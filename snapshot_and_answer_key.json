@@ -1,0 +1,2576 @@
+{
+ "source": "Made-up sample data",
+ "rules": {
+  "edge_types": [
+   "recorded",
+   "shared_hub",
+   "staged",
+   "suggested"
+  ],
+  "shared_hub": "field h names the hub; removing that hub removes the edge",
+  "mutual_staged": "counted once"
+ },
+ "nodes": [
+  {
+   "id": "Training",
+   "kind": "hub"
+  },
+  {
+   "id": "Knowledge",
+   "kind": "hub"
+  },
+  {
+   "id": "Research",
+   "kind": "hub"
+  },
+  {
+   "id": "Teaching",
+   "kind": "hub"
+  },
+  {
+   "id": "Development",
+   "kind": "hub"
+  },
+  {
+   "id": "Ideas",
+   "kind": "hub"
+  },
+  {
+   "id": "Career",
+   "kind": "hub"
+  },
+  {
+   "id": "Resume Supplement",
+   "kind": "project"
+  },
+  {
+   "id": "Flashcard Game",
+   "kind": "project"
+  },
+  {
+   "id": "Concept Poster",
+   "kind": "project"
+  },
+  {
+   "id": "Intro Lecture",
+   "kind": "project"
+  },
+  {
+   "id": "Seminar Talk",
+   "kind": "project",
+   "last": "A shared speaking slot appears on the planning schedule.",
+   "next": "Confirm the speaking split and topic before preparing slides.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Exam Review",
+   "kind": "project",
+   "last": "Focus on one subject. Preserve source cues and label added material.",
+   "next": "Compare one recall card against its original objective.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Handoff QI",
+   "kind": "project"
+  },
+  {
+   "id": "Journal Club",
+   "kind": "project",
+   "last": "A session is listed as a planning date.",
+   "next": "Confirm the role and time.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Essay on Tools",
+   "kind": "project"
+  },
+  {
+   "id": "Coursework",
+   "kind": "project",
+   "last": "Some modules were reported incomplete. Viewed resources and completion differ.",
+   "next": "Check the current status and identify the first unfinished requirement.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Reflections",
+   "kind": "project"
+  },
+  {
+   "id": "Daily Focus",
+   "kind": "project"
+  },
+  {
+   "id": "Workforce Review",
+   "kind": "project"
+  },
+  {
+   "id": "Message Study",
+   "kind": "project",
+   "last": "Keep the two opening lines and focus on the work behind a message.",
+   "next": "Review the summary slide for one specific request.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Case Report",
+   "kind": "project",
+   "last": "Preserve the comparison case and the closing line.",
+   "next": "Check the manuscript transition between the two cited cohorts.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Schedule Swap",
+   "kind": "project",
+   "last": "The exchange with a colleague is tentative.",
+   "next": "Confirm both exact weeks before editing any schedule.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Teaching Portfolio",
+   "kind": "project"
+  },
+  {
+   "id": "Elective Clinic",
+   "kind": "project",
+   "last": "Goal of a set number of sessions.",
+   "next": "Reconcile completed sessions against the attendance log.",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Cohort Study",
+   "kind": "project",
+   "last": "Use two reviewers for the retrospective study.",
+   "next": "Compare the reviewers’ definitions of the outcome.",
+   "upd": "Week 2",
+   "stagedNext": "confirm the next meeting"
+  },
+  {
+   "id": "Story Game",
+   "kind": "project"
+  },
+  {
+   "id": "Widgets",
+   "kind": "project"
+  },
+  {
+   "id": "Workload Notes",
+   "kind": "note"
+  },
+  {
+   "id": "Word Scales",
+   "kind": "note"
+  },
+  {
+   "id": "Retrieval Notes",
+   "kind": "note"
+  },
+  {
+   "id": "Lecture Library",
+   "kind": "note"
+  },
+  {
+   "id": "Quality Notes",
+   "kind": "note",
+   "upd": "Week 5",
+   "updStaged": true,
+   "stagedNext": "Resume after the break"
+  },
+  {
+   "id": "Systems Notes",
+   "kind": "note",
+   "upd": "Week 5",
+   "updStaged": true
+  },
+  {
+   "id": "Local Processing",
+   "kind": "note",
+   "upd": "Week 5",
+   "updStaged": true,
+   "stagedNext": "Test on one permitted lecture: Sample Lecture"
+  },
+  {
+   "id": "Source_Check_Files.zip",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Prompts_for_Source_Check.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "CSV EXPORT",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "FILING",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Overview Notes",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Operating_Kit.zip",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "README.md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Status_Skills.zip",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "README (1).md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "table (1).csv",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Goals and project states.csv",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Cloud_Backup.zip",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Tool_Comparison_Analysis.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Tool_Comparison_Analysis.pdf",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Calendar.ics",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Calendar.md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Study-One-Supplement-S1.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Study-One-Manuscript.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "2.Study-Two-Proposal.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Study-Two-Proposal.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Message-Topic-Analysis.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Study-Three-Supplement-S1.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Study-Three-Manuscript-Draft.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Model_Metrics_Formulas.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "table.csv",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "v2.Model-Metrics-Summary.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Model-Metrics-Summary.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Policy background and technical notes.md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Policy background and technical notes.pdf",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Policy background and technical notes.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "DISCLOSURES.docx",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Optimization_Rules.md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Productivity_Protocol.md",
+   "kind": "file",
+   "upd": "Week 5"
+  },
+  {
+   "id": "Hub_Implementation_Prompt.md",
+   "kind": "file",
+   "upd": "Week 4"
+  },
+  {
+   "id": "Handout on Topic A.docx",
+   "kind": "file",
+   "upd": "Week 4"
+  },
+  {
+   "id": "Figure for Topic A.jpg",
+   "kind": "file",
+   "upd": "Week 4"
+  },
+  {
+   "id": "topic_b_flashcard_game.json",
+   "kind": "file",
+   "upd": "Week 3"
+  },
+  {
+   "id": "Duration article.pdf",
+   "kind": "file",
+   "upd": "Week 3"
+  },
+  {
+   "id": "Cohort comparison article.pdf",
+   "kind": "file",
+   "upd": "Week 3"
+  },
+  {
+   "id": "Hub_Main_Vault.zip",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Hub_Handoff",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Hub_Handoff.zip",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Hub_Vault.zip",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Hub.md",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Launcher_Installer.dmg",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Widget_Storage_Notes.md",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Lecture_Library_Complete.zip",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Wiki_Plan.md",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Widgets_Task_Board.zip",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Workstation_Guide (2).md",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Workstation_Guide.md",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "Revised paragraph.docx",
+   "kind": "file",
+   "upd": "Week 2"
+  },
+  {
+   "id": "v1.Topic_B_Handout.docx",
+   "kind": "file",
+   "upd": "Week 1"
+  },
+  {
+   "id": "Advanced Methods.docx",
+   "kind": "file",
+   "upd": "Week 1"
+  },
+  {
+   "id": "Troubleshooting Guide.docx",
+   "kind": "file",
+   "upd": "Week 1"
+  },
+  {
+   "id": "Exam-Vault",
+   "kind": "named"
+  },
+  {
+   "id": "NOTE TEMPLATE",
+   "kind": "named"
+  },
+  {
+   "id": "Handouts_PORTFOLIO",
+   "kind": "named"
+  },
+  {
+   "id": "Message_Formulas_Package",
+   "kind": "named"
+  },
+  {
+   "id": "Study Data, PART A",
+   "kind": "named",
+   "next": "“NEXT STEP FOR MESSAGE PROJECT”",
+   "nextNote": true
+  },
+  {
+   "id": "Shared Resources",
+   "kind": "named"
+  },
+  {
+   "id": "HANDOUTS_Recall Sheet.docx",
+   "kind": "named"
+  },
+  {
+   "id": "Topic-Vault",
+   "kind": "named"
+  },
+  {
+   "id": "MEMORY PALACE HTML",
+   "kind": "named"
+  }
+ ],
+ "edges": [
+  {
+   "from": "Seminar Talk",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Seminar Talk’s Hubs line names Training."
+  },
+  {
+   "from": "Exam Review",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Exam Review’s Hubs line names Training."
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Handoff QI’s Hubs line names Training."
+  },
+  {
+   "from": "Journal Club",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Journal Club’s Hubs line names Training."
+  },
+  {
+   "from": "Coursework",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Coursework’s Hubs line names Training."
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Schedule Swap’s Hubs line names Training."
+  },
+  {
+   "from": "Elective Clinic",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Elective Clinic’s Hubs line names Training."
+  },
+  {
+   "from": "Cohort Study",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Cohort Study’s Hubs line names Training."
+  },
+  {
+   "from": "Widgets",
+   "to": "Training",
+   "type": "recorded",
+   "reason": "Widgets’s Hubs line names Training."
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Handoff QI",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Handoff QI",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Coursework",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Coursework",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Coursework",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Coursework",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Elective Clinic",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Elective Clinic",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Elective Clinic",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Cohort Study",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Training.",
+   "hub": "Training"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Flashcard Game’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Concept Poster’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Intro Lecture’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Exam Review",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Exam Review’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Daily Focus’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Case Report",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Case Report’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Cohort Study",
+   "to": "Knowledge",
+   "type": "recorded",
+   "reason": "Cohort Study’s Hubs line names Knowledge."
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Concept Poster",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Intro Lecture",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Intro Lecture",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Case Report",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Knowledge.",
+   "hub": "Knowledge"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Research",
+   "type": "recorded",
+   "reason": "Handoff QI’s Hubs line names Research."
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Research",
+   "type": "recorded",
+   "reason": "Workforce Review’s Hubs line names Research."
+  },
+  {
+   "from": "Message Study",
+   "to": "Research",
+   "type": "recorded",
+   "reason": "Message Study’s Hubs line names Research."
+  },
+  {
+   "from": "Case Report",
+   "to": "Research",
+   "type": "recorded",
+   "reason": "Case Report’s Hubs line names Research."
+  },
+  {
+   "from": "Cohort Study",
+   "to": "Research",
+   "type": "recorded",
+   "reason": "Cohort Study’s Hubs line names Research."
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Message Study",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Message Study",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Case Report",
+   "to": "Cohort Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Research.",
+   "hub": "Research"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Flashcard Game’s Hubs line names Teaching."
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Concept Poster’s Hubs line names Teaching."
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Intro Lecture’s Hubs line names Teaching."
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Seminar Talk’s Hubs line names Teaching."
+  },
+  {
+   "from": "Exam Review",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Exam Review’s Hubs line names Teaching."
+  },
+  {
+   "from": "Journal Club",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Journal Club’s Hubs line names Teaching."
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Essay on Tools’s Hubs line names Teaching."
+  },
+  {
+   "from": "Coursework",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Coursework’s Hubs line names Teaching."
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Daily Focus’s Hubs line names Teaching."
+  },
+  {
+   "from": "Case Report",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Case Report’s Hubs line names Teaching."
+  },
+  {
+   "from": "Teaching Portfolio",
+   "to": "Teaching",
+   "type": "recorded",
+   "reason": "Teaching Portfolio’s Hubs line names Teaching."
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Concept Poster",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Intro Lecture",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Seminar Talk",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Intro Lecture",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Seminar Talk",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Seminar Talk",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Intro Lecture",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Exam Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Journal Club",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Exam Review",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Journal Club",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Coursework",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Coursework",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Coursework",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Coursework",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Case Report",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Case Report",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Teaching.",
+   "hub": "Teaching"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Resume Supplement’s Hubs line names Development."
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Flashcard Game’s Hubs line names Development."
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Handoff QI’s Hubs line names Development."
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Daily Focus’s Hubs line names Development."
+  },
+  {
+   "from": "Message Study",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Message Study’s Hubs line names Development."
+  },
+  {
+   "from": "Story Game",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Story Game’s Hubs line names Development."
+  },
+  {
+   "from": "Widgets",
+   "to": "Development",
+   "type": "recorded",
+   "reason": "Widgets’s Hubs line names Development."
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Flashcard Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Handoff QI",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Handoff QI",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Daily Focus",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Message Study",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Message Study",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Story Game",
+   "to": "Widgets",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Development.",
+   "hub": "Development"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Concept Poster’s Hubs line names Ideas."
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Essay on Tools’s Hubs line names Ideas."
+  },
+  {
+   "from": "Reflections",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Reflections’s Hubs line names Ideas."
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Workforce Review’s Hubs line names Ideas."
+  },
+  {
+   "from": "Message Study",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Message Study’s Hubs line names Ideas."
+  },
+  {
+   "from": "Story Game",
+   "to": "Ideas",
+   "type": "recorded",
+   "reason": "Story Game’s Hubs line names Ideas."
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Essay on Tools",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Reflections",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Concept Poster",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Reflections",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Reflections",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Reflections",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Reflections",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Message Study",
+   "to": "Story Game",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Ideas.",
+   "hub": "Ideas"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Resume Supplement’s Hubs line names Career."
+  },
+  {
+   "from": "Reflections",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Reflections’s Hubs line names Career."
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Workforce Review’s Hubs line names Career."
+  },
+  {
+   "from": "Message Study",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Message Study’s Hubs line names Career."
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Schedule Swap’s Hubs line names Career."
+  },
+  {
+   "from": "Teaching Portfolio",
+   "to": "Career",
+   "type": "recorded",
+   "reason": "Teaching Portfolio’s Hubs line names Career."
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Reflections",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Resume Supplement",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Reflections",
+   "to": "Workforce Review",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Reflections",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Reflections",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Reflections",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Message Study",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Message Study",
+   "to": "Schedule Swap",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Message Study",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Schedule Swap",
+   "to": "Teaching Portfolio",
+   "type": "shared_hub",
+   "reason": "Both Hubs lines name Career.",
+   "hub": "Career"
+  },
+  {
+   "from": "Handoff QI",
+   "to": "Message Study",
+   "type": "staged",
+   "reason": "Proposal 02 (Message Study) names Handoff QI in “Also connected”."
+  },
+  {
+   "from": "Workforce Review",
+   "to": "Message Study",
+   "type": "staged",
+   "reason": "Proposal 02 (Message Study) names Workforce Review in “Also connected”. Proposal 09 (Workforce Review) names Message Study in “Also connected”. Mutual."
+  },
+  {
+   "from": "Seminar Talk",
+   "to": "Case Report",
+   "type": "staged",
+   "reason": "Proposal 06 (Seminar Talk) names Case Report in “Also connected”. JARVIS lists this link under Needs you: keep it only if Case Report is a planned topic."
+  },
+  {
+   "from": "Flashcard Game",
+   "to": "Daily Focus",
+   "type": "staged",
+   "reason": "Proposal 07 (Daily Focus) names Flashcard Game in “Also connected”."
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Widgets",
+   "type": "staged",
+   "reason": "Proposal 07 (Daily Focus) names Widgets in “Also connected”. Proposal 08 (Widgets) names Daily Focus in its text. Mutual."
+  },
+  {
+   "from": "Workload Notes",
+   "to": "Handoff QI",
+   "type": "staged",
+   "reason": "Proposal 11 (Workload Notes) names Handoff QI in “Also connected”."
+  },
+  {
+   "from": "Lecture Library",
+   "to": "Word Scales",
+   "type": "staged",
+   "reason": "Proposal 13 (Word Scales) names Lecture Library in “Also connected”."
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Retrieval Notes",
+   "type": "staged",
+   "reason": "Proposal 14 (Retrieval Notes) names Essay on Tools in “Also connected”."
+  },
+  {
+   "from": "Lecture Library",
+   "to": "Retrieval Notes",
+   "type": "staged",
+   "reason": "Proposal 14 (Retrieval Notes) names Lecture Library in “Also connected”."
+  },
+  {
+   "from": "Daily Focus",
+   "to": "Retrieval Notes",
+   "type": "staged",
+   "reason": "Proposal 14 (Retrieval Notes) names Daily Focus in “Also connected”."
+  },
+  {
+   "from": "Knowledge",
+   "to": "Lecture Library",
+   "type": "staged",
+   "reason": "Proposal 15 (Lecture Library) names Knowledge in “Also connected”."
+  },
+  {
+   "from": "Development",
+   "to": "Lecture Library",
+   "type": "staged",
+   "reason": "Proposal 15 (Lecture Library) names Development in “Also connected”."
+  },
+  {
+   "from": "Quality Notes",
+   "to": "Research",
+   "type": "staged",
+   "reason": "Proposal 16 (Quality Notes) names Research in its staged Hubs line."
+  },
+  {
+   "from": "Ideas",
+   "to": "Quality Notes",
+   "type": "staged",
+   "reason": "Proposal 16 (Quality Notes) names Ideas in its staged Hubs line."
+  },
+  {
+   "from": "Essay on Tools",
+   "to": "Quality Notes",
+   "type": "staged",
+   "reason": "Proposal 16 (Quality Notes) names Essay on Tools in “Also connected”."
+  },
+  {
+   "from": "Quality Notes",
+   "to": "Story Game",
+   "type": "staged",
+   "reason": "Proposal 16 (Quality Notes) names Story Game in “Also connected”."
+  },
+  {
+   "from": "Ideas",
+   "to": "Systems Notes",
+   "type": "staged",
+   "reason": "Proposal 17 (Systems Notes) names Ideas in its staged Hubs line."
+  },
+  {
+   "from": "Career",
+   "to": "Systems Notes",
+   "type": "staged",
+   "reason": "Proposal 17 (Systems Notes) names Career in its staged Hubs line."
+  },
+  {
+   "from": "Workload Notes",
+   "to": "Systems Notes",
+   "type": "staged",
+   "reason": "Proposal 17 (Systems Notes) names Workload Notes in “Also connected”."
+  },
+  {
+   "from": "Development",
+   "to": "Local Processing",
+   "type": "staged",
+   "reason": "Proposal 18 (Local Processing) names Development in its staged Hubs line."
+  },
+  {
+   "from": "Local Processing",
+   "to": "Teaching",
+   "type": "staged",
+   "reason": "Proposal 18 (Local Processing) names Teaching in its staged Hubs line."
+  },
+  {
+   "from": "README.md",
+   "to": "README (1).md",
+   "type": "suggested",
+   "reason": "File names match: “README”."
+  },
+  {
+   "from": "table (1).csv",
+   "to": "table.csv",
+   "type": "suggested",
+   "reason": "File names match: “table”."
+  },
+  {
+   "from": "Tool_Comparison_Analysis.docx",
+   "to": "Tool_Comparison_Analysis.pdf",
+   "type": "suggested",
+   "reason": "File names match: “Tool Comparison Analysis”."
+  },
+  {
+   "from": "Hub_Calendar.ics",
+   "to": "Hub_Calendar.md",
+   "type": "suggested",
+   "reason": "File names match: “Hub Calendar”."
+  },
+  {
+   "from": "Study-One-Supplement-S1.docx",
+   "to": "Study-One-Manuscript.docx",
+   "type": "suggested",
+   "reason": "File names open with the same words: “Study One”."
+  },
+  {
+   "from": "2.Study-Two-Proposal.docx",
+   "to": "Study-Two-Proposal.docx",
+   "type": "suggested",
+   "reason": "File names match: “Study Two Proposal”."
+  },
+  {
+   "from": "Study-Three-Supplement-S1.docx",
+   "to": "Study-Three-Manuscript-Draft.docx",
+   "type": "suggested",
+   "reason": "File names open with the same words: “Study Three”."
+  },
+  {
+   "from": "Model_Metrics_Formulas.docx",
+   "to": "v2.Model-Metrics-Summary.docx",
+   "type": "suggested",
+   "reason": "File names open with the same words: “Model Metrics”."
+  },
+  {
+   "from": "Model_Metrics_Formulas.docx",
+   "to": "Model-Metrics-Summary.docx",
+   "type": "suggested",
+   "reason": "File names open with the same words: “Model Metrics”."
+  },
+  {
+   "from": "v2.Model-Metrics-Summary.docx",
+   "to": "Model-Metrics-Summary.docx",
+   "type": "suggested",
+   "reason": "File names match: “Model Metrics Summary”."
+  },
+  {
+   "from": "Policy background and technical notes.md",
+   "to": "Policy background and technical notes.pdf",
+   "type": "suggested",
+   "reason": "File names match: “Policy background and technical notes”."
+  },
+  {
+   "from": "Policy background and technical notes.md",
+   "to": "Policy background and technical notes.docx",
+   "type": "suggested",
+   "reason": "File names match: “Policy background and technical notes”."
+  },
+  {
+   "from": "Policy background and technical notes.pdf",
+   "to": "Policy background and technical notes.docx",
+   "type": "suggested",
+   "reason": "File names match: “Policy background and technical notes”."
+  },
+  {
+   "from": "topic_b_flashcard_game.json",
+   "to": "v1.Topic_B_Handout.docx",
+   "type": "suggested",
+   "reason": "File names open with the same words: “topic b”."
+  },
+  {
+   "from": "Hub_Handoff",
+   "to": "Hub_Handoff.zip",
+   "type": "suggested",
+   "reason": "File names match: “Hub Handoff”."
+  },
+  {
+   "from": "Workstation_Guide (2).md",
+   "to": "Workstation_Guide.md",
+   "type": "suggested",
+   "reason": "File names match: “Workstation Guide”."
+  },
+  {
+   "from": "topic_b_flashcard_game.json",
+   "to": "Flashcard Game",
+   "type": "suggested",
+   "reason": "The file name contains “Flashcard Game”."
+  },
+  {
+   "from": "Widget_Storage_Notes.md",
+   "to": "Widgets",
+   "type": "suggested",
+   "reason": "Proposal 08 (Widgets) mentions a file with this exact name."
+  },
+  {
+   "from": "Lecture_Library_Complete.zip",
+   "to": "Lecture Library",
+   "type": "suggested",
+   "reason": "The file name contains “Lecture Library”."
+  },
+  {
+   "from": "Widgets_Task_Board.zip",
+   "to": "Widgets",
+   "type": "suggested",
+   "reason": "The file name contains “Widgets”."
+  },
+  {
+   "from": "Exam-Vault",
+   "to": "NOTE TEMPLATE",
+   "type": "suggested",
+   "reason": "The sample note lists it right after “Exam-Vault→”. That it sits inside is my reading."
+  },
+  {
+   "from": "Exam-Vault",
+   "to": "Handouts_PORTFOLIO",
+   "type": "suggested",
+   "reason": "The sample note lists it right after “Exam-Vault→”. That it sits inside is my reading."
+  },
+  {
+   "from": "Message_Formulas_Package",
+   "to": "Study Data, PART A",
+   "type": "recorded",
+   "reason": "The sample note ties both to the message project."
+  },
+  {
+   "from": "Message_Formulas_Package",
+   "to": "Message Study",
+   "type": "suggested",
+   "reason": "The sample note says “message project”. That it means Message Study is my reading."
+  },
+  {
+   "from": "Message_Formulas_Package",
+   "to": "Handoff QI",
+   "type": "suggested",
+   "reason": "The sample note says “message project”. That it means Handoff QI is my reading."
+  },
+  {
+   "from": "Study Data, PART A",
+   "to": "Message Study",
+   "type": "suggested",
+   "reason": "The sample note says “message project”. That it means Message Study is my reading."
+  },
+  {
+   "from": "Study Data, PART A",
+   "to": "Handoff QI",
+   "type": "suggested",
+   "reason": "The sample note says “message project”. That it means Handoff QI is my reading."
+  },
+  {
+   "from": "Lecture Library",
+   "to": "HANDOUTS_Recall Sheet.docx",
+   "type": "recorded",
+   "reason": "The sample note gives both as examples on neighboring lines."
+  },
+  {
+   "from": "Topic-Vault",
+   "to": "MEMORY PALACE HTML",
+   "type": "recorded",
+   "reason": "The sample note lists both under “Will merge with:”."
+  },
+  {
+   "from": "Lecture Library",
+   "to": "Topic-Vault",
+   "type": "suggested",
+   "reason": "The sample note says “Will merge with:” Topic-Vault. That this is one of the things converging is my reading."
+  },
+  {
+   "from": "HANDOUTS_Recall Sheet.docx",
+   "to": "Topic-Vault",
+   "type": "suggested",
+   "reason": "The sample note says “Will merge with:” Topic-Vault. That this is one of the things converging is my reading."
+  },
+  {
+   "from": "Shared Resources",
+   "to": "Topic-Vault",
+   "type": "suggested",
+   "reason": "The sample note says “Will merge with:” Topic-Vault. That this is one of the things converging is my reading."
+  },
+  {
+   "from": "Teaching Portfolio",
+   "to": "Handouts_PORTFOLIO",
+   "type": "suggested",
+   "reason": "The sample note opens with “long term: teaching portfolio”. The match is my reading."
+  }
+ ],
+ "named_without_record": [
+  [
+   "Message Study",
+   "02",
+   "Data Systems"
+  ],
+  [
+   "Daily Focus",
+   "07",
+   "Process Improvement"
+  ],
+  [
+   "Workforce Review",
+   "09",
+   "Process Improvement"
+  ],
+  [
+   "Systems Notes",
+   "17",
+   "Data Systems"
+  ],
+  [
+   "Local Processing",
+   "18",
+   "Sample Lecture"
+  ]
+ ],
+ "answer_key": {
+  "nodes": 99,
+  "edges": 278,
+  "confirmed_only_comes_loose": [
+   [
+    "2.Study-Two-Proposal.docx"
+   ],
+   [
+    "Exam-Vault"
+   ],
+   [
+    "HANDOUTS_Recall Sheet.docx",
+    "Lecture Library"
+   ],
+   [
+    "Handouts_PORTFOLIO"
+   ],
+   [
+    "Hub_Calendar.ics"
+   ],
+   [
+    "Hub_Calendar.md"
+   ],
+   [
+    "Hub_Handoff"
+   ],
+   [
+    "Hub_Handoff.zip"
+   ],
+   [
+    "Lecture_Library_Complete.zip"
+   ],
+   [
+    "Local Processing"
+   ],
+   [
+    "MEMORY PALACE HTML",
+    "Topic-Vault"
+   ],
+   [
+    "Message_Formulas_Package",
+    "Study Data, PART A"
+   ],
+   [
+    "Model-Metrics-Summary.docx"
+   ],
+   [
+    "Model_Metrics_Formulas.docx"
+   ],
+   [
+    "NOTE TEMPLATE"
+   ],
+   [
+    "Policy background and technical notes.docx"
+   ],
+   [
+    "Policy background and technical notes.md"
+   ],
+   [
+    "Policy background and technical notes.pdf"
+   ],
+   [
+    "Quality Notes"
+   ],
+   [
+    "README (1).md"
+   ],
+   [
+    "README.md"
+   ],
+   [
+    "Retrieval Notes"
+   ],
+   [
+    "Shared Resources"
+   ],
+   [
+    "Study-One-Manuscript.docx"
+   ],
+   [
+    "Study-One-Supplement-S1.docx"
+   ],
+   [
+    "Study-Three-Manuscript-Draft.docx"
+   ],
+   [
+    "Study-Three-Supplement-S1.docx"
+   ],
+   [
+    "Study-Two-Proposal.docx"
+   ],
+   [
+    "Systems Notes"
+   ],
+   [
+    "Tool_Comparison_Analysis.docx"
+   ],
+   [
+    "Tool_Comparison_Analysis.pdf"
+   ],
+   [
+    "Widget_Storage_Notes.md"
+   ],
+   [
+    "Widgets_Task_Board.zip"
+   ],
+   [
+    "Word Scales"
+   ],
+   [
+    "Workload Notes"
+   ],
+   [
+    "Workstation_Guide (2).md"
+   ],
+   [
+    "Workstation_Guide.md"
+   ],
+   [
+    "table (1).csv"
+   ],
+   [
+    "table.csv"
+   ],
+   [
+    "topic_b_flashcard_game.json"
+   ],
+   [
+    "v1.Topic_B_Handout.docx"
+   ],
+   [
+    "v2.Model-Metrics-Summary.docx"
+   ]
+  ],
+  "remove_one_record_comes_loose": {
+   "Training": [
+    [
+     "Elective Clinic"
+    ]
+   ],
+   "Flashcard Game": [
+    [
+     "topic_b_flashcard_game.json",
+     "v1.Topic_B_Handout.docx"
+    ]
+   ],
+   "Teaching Portfolio": [
+    [
+     "Exam-Vault",
+     "Handouts_PORTFOLIO",
+     "NOTE TEMPLATE"
+    ]
+   ],
+   "Widgets": [
+    [
+     "Widget_Storage_Notes.md"
+    ],
+    [
+     "Widgets_Task_Board.zip"
+    ]
+   ],
+   "Lecture Library": [
+    [
+     "HANDOUTS_Recall Sheet.docx",
+     "MEMORY PALACE HTML",
+     "Shared Resources",
+     "Topic-Vault"
+    ],
+    [
+     "Lecture_Library_Complete.zip"
+    ],
+    [
+     "Word Scales"
+    ]
+   ],
+   "topic_b_flashcard_game.json": [
+    [
+     "v1.Topic_B_Handout.docx"
+    ]
+   ],
+   "Exam-Vault": [
+    [
+     "NOTE TEMPLATE"
+    ]
+   ],
+   "Handouts_PORTFOLIO": [
+    [
+     "Exam-Vault",
+     "NOTE TEMPLATE"
+    ]
+   ],
+   "Topic-Vault": [
+    [
+     "MEMORY PALACE HTML"
+    ],
+    [
+     "Shared Resources"
+    ]
+   ]
+  },
+  "remove_any_other_record": "nothing comes loose"
+ }
+}
